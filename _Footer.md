@@ -1,5 +1,4 @@
 ---
-Title: "Hackthebox notes"
+Title: "Hackthebox Notes"
 Author: "Musab Ali"
-output: pdf_document
 ---
