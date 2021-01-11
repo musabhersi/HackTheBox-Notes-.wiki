@@ -1,7 +1,9 @@
 ---
 title: "Hackthebox notes"
 author: "Musab Ali"
-footer-includes:
-- \fancyfoot[CO,CE]{And this is a fancy footer}
+extra_content:
+     header: |
+             **Hackthebox Notes should go here** 
+  
 output: pdf_document
 ---
