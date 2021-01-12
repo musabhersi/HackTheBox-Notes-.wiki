@@ -1,4 +1,4 @@
 ---
-Title: "Hackthebox Notes"
-Author: "Musab Ali"
+Title: Hackthebox Notes
+Author: Musab Ali
 ---
